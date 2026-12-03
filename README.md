@@ -4,7 +4,7 @@
 ![Topics](https://img.shields.io/badge/Topics-21-blue)
 ![Markdown](https://img.shields.io/badge/Notes-Markdown-black?logo=markdown&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-smbashadev-181717?logo=github&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-smbasha-fsdev-181717?logo=github&logoColor=white)
 
 ## About
 
@@ -90,5 +90,4 @@ This repository is created for:
 
 - **Email:** smbashadev@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/shaikbasha-dev/
-- **GitHub:** https://github.com/smbashadev
-- **Portfolio:** https://smbashadev.github.io/Developer-Portfolio-Project/
+- **GitHub:** https://github.com/smbasha-fsdev
